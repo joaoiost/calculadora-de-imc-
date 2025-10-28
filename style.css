@@ -1,0 +1,53 @@
+  body {
+      margin: 0;
+      background-color: #f8f9fa;
+    }
+
+    /* Cor personalizada do cabeçalho */
+    .navbar {
+      background: linear-gradient(90deg, #009e60, #00c785);
+    }
+
+    /* Logo / nome do site */
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.4rem;
+      letter-spacing: 1px;
+      color: #fff !important;
+    }
+
+    /* Links do menu */
+    .nav-link {
+      color: #e8ffe8 !important;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #ffffff !important;
+      text-shadow: 0 0 5px #a8ffb0;
+    }
+
+    /* Botão de ação */
+    .btn-saude {
+      background-color: #ffffff;
+      color: #009e60;
+      font-weight: 600;
+      border-radius: 30px;
+      transition: 0.3s;
+    }
+
+    .btn-saude:hover {
+      background-color: #00b972;
+      color: white;
+      transform: scale(1.05);
+    }
+
+
+    /* area de calcule imc*/
+.calcule-imc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
